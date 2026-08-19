@@ -1,6 +1,6 @@
 ### Olá, eu sou o Jean Carlo 👋
 
-**Cientista de dados em formação (Univesp).** Antes: 5 anos e meio de Banco do Brasil, 2 anos como dono de uma empresa de alimentos, intercâmbio em Sydney. Hoje construo e mantenho **dois produtos de dados sozinho, em produção** — do ETL ao deploy.
+**Cientista de dados em formação (Univesp).** Antes: 5 anos e meio de Banco do Brasil, 2 anos como dono de uma empresa de alimentos, intercâmbio em Sydney - Australia. Hoje construo e mantenho **dois produtos de dados sozinho, em produção** — do ETL ao deploy.
 
 ## 🚀 Em produção agora
 

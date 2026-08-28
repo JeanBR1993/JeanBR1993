@@ -6,7 +6,7 @@
 
 | | Produto | O que faz | Stack |
 |---|---|---|---|
-| 🏠 | **[ArremateFocado](https://arrematefocado.com.br)** | Agregador de leilões imobiliários de SP (70+ fontes, ~2.400 lotes ativos) com **precificação por ML**: LightGBM treinado em 277 mil transações imobiliárias reais, banda de confiança de 70% (conformal prediction), retreino mensal com gate que bloqueia deploy se as métricas regredirem | Django · PostgreSQL/PostGIS · Scrapy · LightGBM · Docker |
+| 🏠 | **[ArremateFocado](https://arrematefocado.com.br)** | Agregador de leilões imobiliários de SP (80+ fontes, ~1.800 lotes ativos) com **precificação por ML**: LightGBM treinado em 277 mil transações imobiliárias reais, banda de confiança de 70% (conformal prediction), retreino mensal com gate que bloqueia deploy se as métricas regredirem | Django · PostgreSQL/PostGIS · Scrapy · LightGBM · Docker |
 | 📊 | **[DadosCrimeSP](https://dadoscrimesp.com.br)** | **12,5 milhões de ocorrências criminais** da SSP-SP (2002–2026) em mapa interativo, com índice de criminalidade ponderado por gravidade (metodologia pública) e ETL mensal 100% automatizado | Django · PostgreSQL · Redis · scipy/shapely · Leaflet |
 
 *Os repositórios dos produtos são privados (código de produto comercial) — Os sites acima estão abertos: é o produto funcionando.*
